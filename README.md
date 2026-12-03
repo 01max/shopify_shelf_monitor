@@ -1,7 +1,7 @@
 # ShopifyShelfMonitor
 
 > [!WARNING]
-> **This project is no longer maintained.** It depends on Shopify storefront behavior that can change without notice. Do not rely on its scheduled checks or Telegram alerts for ongoing monitoring.
+> **This project is no longer maintained.** Shopify removed the legacy storefront endpoints the monitor uses through Showroom, so the monitor no longer works with current Shopify storefronts. Do not rely on its scheduled checks or Telegram alerts for ongoing monitoring.
 
 A Ruby script that monitors a Shopify store for product price/availability changes and collection updates, running on a schedule via GitHub Actions. Notifications are sent to Telegram.
 
